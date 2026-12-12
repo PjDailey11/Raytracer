@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/pjdai/Desktop/Projects/Raytracer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\Raytracer.dir\\src\\main.cpp.obj -c C:\\Users\\pjdai\\Desktop\\Projects\\Raytracer\\src\\main.cpp",
+  "file": "C:/Users/pjdai/Desktop/Projects/Raytracer/src/main.cpp",
+  "output": "C:/Users/pjdai/Desktop/Projects/Raytracer/build/CMakeFiles/Raytracer.dir/src/main.cpp.obj"
+}
+]

@@ -3,6 +3,7 @@
 
 CMakeFiles/Raytracer.dir/src/main.cpp.o: /mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/main.cpp \
   /mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/color.h \
+  /mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/ray.h \
   /mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/vec3.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -402,6 +403,12 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 
 /usr/include/math.h:
 
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
+
+/usr/include/locale.h:
+
 /usr/include/c++/15/bits/stl_iterator.h:
 
 /usr/include/alloca.h:
@@ -468,6 +475,16 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 
 /usr/include/c++/15/tr1/legendre_function.tcc:
 
+/usr/include/c++/15/type_traits:
+
+/usr/include/c++/15/bits/refwrap.h:
+
+/lib64/ld-linux-x86-64.so.2:
+
+/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
+
+/usr/include/c++/15/bits/nested_exception.h:
+
 /usr/include/c++/15/bits/range_access.h:
 
 /usr/include/c++/15/bits/locale_facets.tcc:
@@ -492,6 +509,8 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
+/mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/ray.h:
+
 /usr/include/c++/15/bits/locale_classes.h:
 
 /usr/include/x86_64-linux-gnu/bits/time.h:
@@ -507,18 +526,6 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 /usr/include/asm-generic/types.h:
 
 /usr/include/asm-generic/errno-base.h:
-
-/usr/include/asm-generic/bitsperlong.h:
-
-/mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/color.h:
-
-/usr/lib/x86_64-linux-gnu/libm.so.6:
-
-/usr/include/c++/15/debug/assertions.h:
-
-/usr/include/c++/15/bits/std_abs.h:
-
-/usr/include/c++/15/typeinfo:
 
 /usr/include/c++/15/bits/exception.h:
 
@@ -537,6 +544,18 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 /usr/include/c++/15/bits/cpp_type_traits.h:
 
 /usr/include/c++/15/streambuf:
+
+/usr/include/asm-generic/bitsperlong.h:
+
+/mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/color.h:
+
+/usr/lib/x86_64-linux-gnu/libm.so.6:
+
+/usr/include/c++/15/debug/assertions.h:
+
+/usr/include/c++/15/bits/std_abs.h:
+
+/usr/include/c++/15/typeinfo:
 
 /mnt/c/Users/pjdai/Desktop/Projects/Raytracer/src/vec3.h:
 
@@ -589,16 +608,6 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 /usr/include/c++/15/bits/predefined_ops.h:
 
 /usr/include/c++/15/bits/exception_defines.h:
-
-/usr/include/c++/15/type_traits:
-
-/usr/include/c++/15/bits/refwrap.h:
-
-/lib64/ld-linux-x86-64.so.2:
-
-/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
-
-/usr/include/c++/15/bits/nested_exception.h:
 
 /usr/include/c++/15/bits/streambuf.tcc:
 
@@ -735,9 +744,3 @@ CMakeFiles/Raytracer.dir/src/main.cpp.o:
 /usr/include/c++/15/ext/alloc_traits.h:
 
 /usr/include/linux/types.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
-/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
-
-/usr/include/locale.h:
